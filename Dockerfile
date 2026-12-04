@@ -3,7 +3,7 @@ ARG HEADSCALE_VERSION=0.29.8
 
 FROM ghcr.io/juanfont/headscale:${HEADSCALE_VERSION} AS source
 
-FROM alpine:3.24
+FROM alpine:3.25
 RUN apk add --no-cache bash
 
 COPY --from=source /ko-app/headscale /usr/local/bin/headscale
